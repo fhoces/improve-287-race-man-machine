@@ -1,0 +1,45 @@
+Table B1, columns 1 to 5: coefficient (HC1 standard error), R-squared, observations
+
+Column 1  R2 0.01  N 303
+  novelvar           2.602 (1.264)
+
+Column 2  R2 0.18  N 303
+  novelvar           3.953 (1.080)
+  logemp            -0.001 (0.001)
+  log_titles        -0.705 (0.112)
+
+Column 3  R2 0.20  N 303
+  novelvar           4.153 (1.143)
+  logemp            -0.002 (0.001)
+  log_titles        -0.647 (0.120)
+  male              -1.035 (0.540)
+  foreigner          2.725 (4.838)
+  black             -2.904 (2.931)
+  hispanic          -3.964 (5.913)
+  age               -0.055 (0.044)
+
+Column 4  R2 0.27  N 303
+  novelvar           3.425 (1.059)
+  logemp            -0.002 (0.001)
+  log_titles        -0.484 (0.114)
+  male              -0.484 (0.533)
+  foreigner         -8.628 (4.685)
+  black              1.531 (2.635)
+  hispanic          17.642 (5.888)
+  age               -0.063 (0.044)
+  edyears            0.562 (0.101)
+
+Column 5  R2 0.32  N 303
+  novelvar           3.254 (1.014)
+  logemp            -0.003 (0.001)
+  log_titles        -0.272 (0.156)
+  manufacturing     -1.756 (0.698)
+  primary           -0.012 (0.699)
+  services           2.160 (0.575)
+  male               0.270 (0.601)
+  foreigner          1.455 (4.786)
+  black             -2.044 (2.367)
+  hispanic           2.959 (5.873)
+  age               -0.022 (0.042)
+
+Side note, column 6, MASS::rlm in place of Stata's rreg (decides nothing): novelvar 3.326 (1.140)

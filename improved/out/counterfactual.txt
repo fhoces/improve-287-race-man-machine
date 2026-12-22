@@ -1,0 +1,10 @@
+Growth of total employment 1980 to 2015, percent. The authors print 60 and 24.
+  reading                                                                  
+1 A: all 304 occupations, against a share of zero (no share counts as zero)
+2 B: the 303 occupations with a share, against a share of zero             
+3 C: the 303 occupations, against the mean share                           
+  actual counterfactual part_explained rounds_to_60_and_24
+1 53.40  35.96          32.658         FALSE              
+2 53.39  35.95          32.671         FALSE              
+3 53.39  52.44           1.775         FALSE              
+jobs added, millions: 50.07877  mean share: 0.07877915 

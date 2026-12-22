@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+*.dta
+# Written by the run. They repeat the authors' data row by row, so they stay out of the repository.
+improved/out/lin1980.csv
+improved/out/occdata_1980.csv
+improved/out/occdata_2015.csv
+improved/out/b1_data.csv
+improved/out/b1_data_from_raw.csv
