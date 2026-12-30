@@ -5,8 +5,8 @@
 | Study | The Race between Man and Machine: Implications of Technology for Growth, Factor Shares, and Employment |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2018 |
 | Version used | American Economic Review 108(6), https://doi.org/10.1257/aer.20160696, with its online appendix. The census score before was read on the working paper (NBER 22252, revised June 2017), whose table has other numbers |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 7 of 7: Table B1 is reproduced from the person records in the authors' package; marks "our translation (Stata to R)" and "raw data as shipped by the authors". It follows from the census project's ruling of 20 November 2026 on raw files that authors ship |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 6 of 6: Table B1 is reproduced from the person records in the authors' package; marks "our translation (Stata to R)" and "raw data as shipped by the authors". It follows from the census project's ruling of 20 November 2026 on raw files that authors ship |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6); plan by Claude Fable 5.2; under the census project's improvement protocol |
 | Cost | 2.60 dollars at API list prices: 1.25 for the code and its checks and 1.35 for the second check, both of 22 December |
